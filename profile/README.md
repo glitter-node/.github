@@ -21,6 +21,17 @@ maintainability.
 
 ---
 
+## G7 Extension Package Signing
+
+Glitter G7 extensions may include detached Ed25519 signatures.
+Trust registration is an administrator decision.
+
+- [Official Signing Key](https://glitter.kr/g7-signing-key)
+- [Public Key JSON](https://glitter.kr/.well-known/g7-signing-key.json)
+- [Signing Key Registration Guide](../G7_SIGNING_KEY.md)
+
+---
+
 ## Technology Stack
 
 **Backend**
